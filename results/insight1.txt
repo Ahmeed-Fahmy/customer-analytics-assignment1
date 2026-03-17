@@ -1,0 +1,7 @@
+Player count per PC1 bin:
+PC1_bin
+High         8737
+Medium       8086
+Low          2157
+Very High     259
+Name: count, dtype: int64
